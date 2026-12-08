@@ -1,0 +1,2220 @@
+{
+  "project": "Distributed Matrix Multiplication",
+  "matrix_size": 1000,
+  "matrix_a_shape": [
+    1000,
+    1000
+  ],
+  "matrix_b_shape": [
+    1000,
+    1000
+  ],
+  "result_shape": [
+    1000,
+    1000
+  ],
+  "block_size": 100,
+  "blocks_per_dimension": 10,
+  "total_output_blocks": 100,
+  "process_count": 4,
+  "process_grid": [
+    2,
+    2
+  ],
+  "generation_seconds": 0.026595478999979605,
+  "sequential_seconds": 1.3074701400000777,
+  "distributed_seconds": 0.510698038,
+  "speedup": 2.5601628412758415,
+  "parallel_efficiency_percent": 64.00407103189603,
+  "max_process_compute_seconds": 0.4204759149999999,
+  "max_process_distribution_seconds": 0.085466871,
+  "max_process_gather_seconds": 0.12006091299999999,
+  "statistics_gather_seconds": 0.00010496699999995585,
+  "verified": true,
+  "max_absolute_error": 0,
+  "processes": [
+    {
+      "rank": 0,
+      "hostname": "vm",
+      "pid": 1136,
+      "process_row": 0,
+      "process_column": 0,
+      "assigned_output_blocks": 25,
+      "input_a_block_rows": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ],
+      "input_b_block_columns": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ],
+      "input_blocks_received": 100,
+      "input_payload_bytes": 8000000,
+      "output_payload_bytes": 2000000,
+      "distribution_seconds": 0.08259601,
+      "compute_seconds": 0.41631486900000003,
+      "gather_seconds": 0.005281674999999986,
+      "assigned_output_coordinates": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          8,
+          8
+        ]
+      ],
+      "bytes_sent": 24000000,
+      "bytes_received": 6000000
+    },
+    {
+      "rank": 1,
+      "hostname": "vm",
+      "pid": 1137,
+      "process_row": 0,
+      "process_column": 1,
+      "assigned_output_blocks": 25,
+      "input_a_block_rows": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ],
+      "input_b_block_columns": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "input_blocks_received": 100,
+      "input_payload_bytes": 8000000,
+      "output_payload_bytes": 2000000,
+      "distribution_seconds": 0.065175126,
+      "compute_seconds": 0.4204759149999999,
+      "gather_seconds": 0.002343643999999978,
+      "assigned_output_coordinates": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "bytes_received": 8000000,
+      "bytes_sent": 2000000
+    },
+    {
+      "rank": 2,
+      "hostname": "vm",
+      "pid": 1138,
+      "process_row": 1,
+      "process_column": 0,
+      "assigned_output_blocks": 25,
+      "input_a_block_rows": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "input_b_block_columns": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ],
+      "input_blocks_received": 100,
+      "input_payload_bytes": 8000000,
+      "output_payload_bytes": 2000000,
+      "distribution_seconds": 0.08063606400000001,
+      "compute_seconds": 0.301144035,
+      "gather_seconds": 0.11826686299999989,
+      "assigned_output_coordinates": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          9,
+          0
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          8
+        ]
+      ],
+      "bytes_received": 8000000,
+      "bytes_sent": 2000000
+    },
+    {
+      "rank": 3,
+      "hostname": "vm",
+      "pid": 1139,
+      "process_row": 1,
+      "process_column": 1,
+      "assigned_output_blocks": 25,
+      "input_a_block_rows": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "input_b_block_columns": [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      "input_blocks_received": 100,
+      "input_payload_bytes": 8000000,
+      "output_payload_bytes": 2000000,
+      "distribution_seconds": 0.085466871,
+      "compute_seconds": 0.29950537899999996,
+      "gather_seconds": 0.12006091299999999,
+      "assigned_output_coordinates": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          9,
+          7
+        ],
+        [
+          9,
+          9
+        ]
+      ],
+      "bytes_received": 8000000,
+      "bytes_sent": 2000000
+    }
+  ],
+  "a_block_recipients": [
+    {
+      "row": 0,
+      "column": 0,
+      "ranks": [
+        0,
+        1
+      ]
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "ranks": [
+        0,
+        1
+      ]
+    },
+    {
+      "row": 0,
+      "column": 2,
+      "ranks": [
+        0,
+        1
+      ]
+    },
+    {
+      "row": 0,
+      "column": 3,
+      "ranks": [
+        0,
+        1
+      ]
+    },
+    {
+      "row": 0,
+      "column": 4,
+      "ranks": [
+        0,
+        1
+      ]
+    },
+    {
+      "row": 0,
+      "column": 5,
+      "ranks": [
+        0,
+        1
+      ]
+    },
+    {
+      "row": 0,
+      "column": 6,
+      "ranks": [
+        0,
+        1
+      ]
+    },
+    {
+      "row": 0,
+      "column": 7,
+      "ranks": [
+        0,
+        1
+      ]
+    },
+    {
+      "row": 0,
+      "column": 8,
+      "ranks": [
+        0,
+        1
+      ]
+    },
+    {
+      "row": 0,
+      "column": 9,
+      "ranks": [
+        0,
+        1
+      ]
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "ranks": [
+        2,
+        3
+      ]
+    },
+    {
+      "row": 1,
+      "column": 1,
+      "ranks": [
+        2,
+        3
+      ]
+    },
+    {
+      "row": 1,
+      "column": 2,
+      "ranks": [
+        2,
+        3
+      ]
+    },
+    {
+      "row": 1,
+      "column": 3,
+      "ranks": [
+        2,
+        3
+      ]
+    },
+    {
+      "row": 1,
+      "column": 4,
+      "ranks": [
+        2,
+        3
+      ]
+    },
+    {
+      "row": 1,
+      "column": 5,
+      "ranks": [
+        2,
+        3
+      ]
+    },
+    {
+      "row": 1,
+      "column": 6,
+      "ranks": [
+        2,
+        3
+      ]
+    },
+    {
+      "row": 1,
+      "column": 7,
+      "ranks": [
+        2,
+        3
+      ]
+    },
+    {
+      "row": 1,
+      "column": 8,
+      "ranks": [
+        2,
+        3
+      ]
+    },
+    {
+      "row": 1,
+      "column": 9,
+      "ranks": [
+        2,
+        3
+      ]
+    },
+    {
+      "row": 2,
+      "column": 0,
+      "ranks": [
+        0,
+        1
+      ]
+    },
+    {
+      "row": 2,
+      "column": 1,
+      "ranks": [
+        0,
+        1
+      ]
+    },
+    {
+      "row": 2,
+      "column": 2,
+      "ranks": [
+        0,
+        1
+      ]
+    },
+    {
+      "row": 2,
+      "column": 3,
+      "ranks": [
+        0,
+        1
+      ]
+    },
+    {
+      "row": 2,
+      "column": 4,
+      "ranks": [
+        0,
+        1
+      ]
+    },
+    {
+      "row": 2,
+      "column": 5,
+      "ranks": [
+        0,
+        1
+      ]
+    },
+    {
+      "row": 2,
+      "column": 6,
+      "ranks": [
+        0,
+        1
+      ]
+    },
+    {
+      "row": 2,
+      "column": 7,
+      "ranks": [
+        0,
+        1
+      ]
+    },
+    {
+      "row": 2,
+      "column": 8,
+      "ranks": [
+        0,
+        1
+      ]
+    },
+    {
+      "row": 2,
+      "column": 9,
+      "ranks": [
+        0,
+        1
+      ]
+    },
+    {
+      "row": 3,
+      "column": 0,
+      "ranks": [
+        2,
+        3
+      ]
+    },
+    {
+      "row": 3,
+      "column": 1,
+      "ranks": [
+        2,
+        3
+      ]
+    },
+    {
+      "row": 3,
+      "column": 2,
+      "ranks": [
+        2,
+        3
+      ]
+    },
+    {
+      "row": 3,
+      "column": 3,
+      "ranks": [
+        2,
+        3
+      ]
+    },
+    {
+      "row": 3,
+      "column": 4,
+      "ranks": [
+        2,
+        3
+      ]
+    },
+    {
+      "row": 3,
+      "column": 5,
+      "ranks": [
+        2,
+        3
+      ]
+    },
+    {
+      "row": 3,
+      "column": 6,
+      "ranks": [
+        2,
+        3
+      ]
+    },
+    {
+      "row": 3,
+      "column": 7,
+      "ranks": [
+        2,
+        3
+      ]
+    },
+    {
+      "row": 3,
+      "column": 8,
+      "ranks": [
+        2,
+        3
+      ]
+    },
+    {
+      "row": 3,
+      "column": 9,
+      "ranks": [
+        2,
+        3
+      ]
+    },
+    {
+      "row": 4,
+      "column": 0,
+      "ranks": [
+        0,
+        1
+      ]
+    },
+    {
+      "row": 4,
+      "column": 1,
+      "ranks": [
+        0,
+        1
+      ]
+    },
+    {
+      "row": 4,
+      "column": 2,
+      "ranks": [
+        0,
+        1
+      ]
+    },
+    {
+      "row": 4,
+      "column": 3,
+      "ranks": [
+        0,
+        1
+      ]
+    },
+    {
+      "row": 4,
+      "column": 4,
+      "ranks": [
+        0,
+        1
+      ]
+    },
+    {
+      "row": 4,
+      "column": 5,
+      "ranks": [
+        0,
+        1
+      ]
+    },
+    {
+      "row": 4,
+      "column": 6,
+      "ranks": [
+        0,
+        1
+      ]
+    },
+    {
+      "row": 4,
+      "column": 7,
+      "ranks": [
+        0,
+        1
+      ]
+    },
+    {
+      "row": 4,
+      "column": 8,
+      "ranks": [
+        0,
+        1
+      ]
+    },
+    {
+      "row": 4,
+      "column": 9,
+      "ranks": [
+        0,
+        1
+      ]
+    },
+    {
+      "row": 5,
+      "column": 0,
+      "ranks": [
+        2,
+        3
+      ]
+    },
+    {
+      "row": 5,
+      "column": 1,
+      "ranks": [
+        2,
+        3
+      ]
+    },
+    {
+      "row": 5,
+      "column": 2,
+      "ranks": [
+        2,
+        3
+      ]
+    },
+    {
+      "row": 5,
+      "column": 3,
+      "ranks": [
+        2,
+        3
+      ]
+    },
+    {
+      "row": 5,
+      "column": 4,
+      "ranks": [
+        2,
+        3
+      ]
+    },
+    {
+      "row": 5,
+      "column": 5,
+      "ranks": [
+        2,
+        3
+      ]
+    },
+    {
+      "row": 5,
+      "column": 6,
+      "ranks": [
+        2,
+        3
+      ]
+    },
+    {
+      "row": 5,
+      "column": 7,
+      "ranks": [
+        2,
+        3
+      ]
+    },
+    {
+      "row": 5,
+      "column": 8,
+      "ranks": [
+        2,
+        3
+      ]
+    },
+    {
+      "row": 5,
+      "column": 9,
+      "ranks": [
+        2,
+        3
+      ]
+    },
+    {
+      "row": 6,
+      "column": 0,
+      "ranks": [
+        0,
+        1
+      ]
+    },
+    {
+      "row": 6,
+      "column": 1,
+      "ranks": [
+        0,
+        1
+      ]
+    },
+    {
+      "row": 6,
+      "column": 2,
+      "ranks": [
+        0,
+        1
+      ]
+    },
+    {
+      "row": 6,
+      "column": 3,
+      "ranks": [
+        0,
+        1
+      ]
+    },
+    {
+      "row": 6,
+      "column": 4,
+      "ranks": [
+        0,
+        1
+      ]
+    },
+    {
+      "row": 6,
+      "column": 5,
+      "ranks": [
+        0,
+        1
+      ]
+    },
+    {
+      "row": 6,
+      "column": 6,
+      "ranks": [
+        0,
+        1
+      ]
+    },
+    {
+      "row": 6,
+      "column": 7,
+      "ranks": [
+        0,
+        1
+      ]
+    },
+    {
+      "row": 6,
+      "column": 8,
+      "ranks": [
+        0,
+        1
+      ]
+    },
+    {
+      "row": 6,
+      "column": 9,
+      "ranks": [
+        0,
+        1
+      ]
+    },
+    {
+      "row": 7,
+      "column": 0,
+      "ranks": [
+        2,
+        3
+      ]
+    },
+    {
+      "row": 7,
+      "column": 1,
+      "ranks": [
+        2,
+        3
+      ]
+    },
+    {
+      "row": 7,
+      "column": 2,
+      "ranks": [
+        2,
+        3
+      ]
+    },
+    {
+      "row": 7,
+      "column": 3,
+      "ranks": [
+        2,
+        3
+      ]
+    },
+    {
+      "row": 7,
+      "column": 4,
+      "ranks": [
+        2,
+        3
+      ]
+    },
+    {
+      "row": 7,
+      "column": 5,
+      "ranks": [
+        2,
+        3
+      ]
+    },
+    {
+      "row": 7,
+      "column": 6,
+      "ranks": [
+        2,
+        3
+      ]
+    },
+    {
+      "row": 7,
+      "column": 7,
+      "ranks": [
+        2,
+        3
+      ]
+    },
+    {
+      "row": 7,
+      "column": 8,
+      "ranks": [
+        2,
+        3
+      ]
+    },
+    {
+      "row": 7,
+      "column": 9,
+      "ranks": [
+        2,
+        3
+      ]
+    },
+    {
+      "row": 8,
+      "column": 0,
+      "ranks": [
+        0,
+        1
+      ]
+    },
+    {
+      "row": 8,
+      "column": 1,
+      "ranks": [
+        0,
+        1
+      ]
+    },
+    {
+      "row": 8,
+      "column": 2,
+      "ranks": [
+        0,
+        1
+      ]
+    },
+    {
+      "row": 8,
+      "column": 3,
+      "ranks": [
+        0,
+        1
+      ]
+    },
+    {
+      "row": 8,
+      "column": 4,
+      "ranks": [
+        0,
+        1
+      ]
+    },
+    {
+      "row": 8,
+      "column": 5,
+      "ranks": [
+        0,
+        1
+      ]
+    },
+    {
+      "row": 8,
+      "column": 6,
+      "ranks": [
+        0,
+        1
+      ]
+    },
+    {
+      "row": 8,
+      "column": 7,
+      "ranks": [
+        0,
+        1
+      ]
+    },
+    {
+      "row": 8,
+      "column": 8,
+      "ranks": [
+        0,
+        1
+      ]
+    },
+    {
+      "row": 8,
+      "column": 9,
+      "ranks": [
+        0,
+        1
+      ]
+    },
+    {
+      "row": 9,
+      "column": 0,
+      "ranks": [
+        2,
+        3
+      ]
+    },
+    {
+      "row": 9,
+      "column": 1,
+      "ranks": [
+        2,
+        3
+      ]
+    },
+    {
+      "row": 9,
+      "column": 2,
+      "ranks": [
+        2,
+        3
+      ]
+    },
+    {
+      "row": 9,
+      "column": 3,
+      "ranks": [
+        2,
+        3
+      ]
+    },
+    {
+      "row": 9,
+      "column": 4,
+      "ranks": [
+        2,
+        3
+      ]
+    },
+    {
+      "row": 9,
+      "column": 5,
+      "ranks": [
+        2,
+        3
+      ]
+    },
+    {
+      "row": 9,
+      "column": 6,
+      "ranks": [
+        2,
+        3
+      ]
+    },
+    {
+      "row": 9,
+      "column": 7,
+      "ranks": [
+        2,
+        3
+      ]
+    },
+    {
+      "row": 9,
+      "column": 8,
+      "ranks": [
+        2,
+        3
+      ]
+    },
+    {
+      "row": 9,
+      "column": 9,
+      "ranks": [
+        2,
+        3
+      ]
+    }
+  ],
+  "b_block_recipients": [
+    {
+      "row": 0,
+      "column": 0,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "row": 0,
+      "column": 2,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "row": 0,
+      "column": 3,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "row": 0,
+      "column": 4,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "row": 0,
+      "column": 5,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "row": 0,
+      "column": 6,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "row": 0,
+      "column": 7,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "row": 0,
+      "column": 8,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "row": 0,
+      "column": 9,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "row": 1,
+      "column": 0,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "row": 1,
+      "column": 1,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "row": 1,
+      "column": 2,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "row": 1,
+      "column": 3,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "row": 1,
+      "column": 4,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "row": 1,
+      "column": 5,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "row": 1,
+      "column": 6,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "row": 1,
+      "column": 7,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "row": 1,
+      "column": 8,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "row": 1,
+      "column": 9,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "row": 2,
+      "column": 0,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "row": 2,
+      "column": 1,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "row": 2,
+      "column": 2,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "row": 2,
+      "column": 3,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "row": 2,
+      "column": 4,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "row": 2,
+      "column": 5,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "row": 2,
+      "column": 6,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "row": 2,
+      "column": 7,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "row": 2,
+      "column": 8,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "row": 2,
+      "column": 9,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "row": 3,
+      "column": 0,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "row": 3,
+      "column": 1,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "row": 3,
+      "column": 2,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "row": 3,
+      "column": 3,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "row": 3,
+      "column": 4,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "row": 3,
+      "column": 5,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "row": 3,
+      "column": 6,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "row": 3,
+      "column": 7,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "row": 3,
+      "column": 8,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "row": 3,
+      "column": 9,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "row": 4,
+      "column": 0,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "row": 4,
+      "column": 1,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "row": 4,
+      "column": 2,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "row": 4,
+      "column": 3,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "row": 4,
+      "column": 4,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "row": 4,
+      "column": 5,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "row": 4,
+      "column": 6,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "row": 4,
+      "column": 7,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "row": 4,
+      "column": 8,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "row": 4,
+      "column": 9,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "row": 5,
+      "column": 0,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "row": 5,
+      "column": 1,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "row": 5,
+      "column": 2,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "row": 5,
+      "column": 3,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "row": 5,
+      "column": 4,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "row": 5,
+      "column": 5,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "row": 5,
+      "column": 6,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "row": 5,
+      "column": 7,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "row": 5,
+      "column": 8,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "row": 5,
+      "column": 9,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "row": 6,
+      "column": 0,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "row": 6,
+      "column": 1,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "row": 6,
+      "column": 2,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "row": 6,
+      "column": 3,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "row": 6,
+      "column": 4,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "row": 6,
+      "column": 5,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "row": 6,
+      "column": 6,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "row": 6,
+      "column": 7,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "row": 6,
+      "column": 8,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "row": 6,
+      "column": 9,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "row": 7,
+      "column": 0,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "row": 7,
+      "column": 1,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "row": 7,
+      "column": 2,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "row": 7,
+      "column": 3,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "row": 7,
+      "column": 4,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "row": 7,
+      "column": 5,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "row": 7,
+      "column": 6,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "row": 7,
+      "column": 7,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "row": 7,
+      "column": 8,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "row": 7,
+      "column": 9,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "row": 8,
+      "column": 0,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "row": 8,
+      "column": 1,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "row": 8,
+      "column": 2,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "row": 8,
+      "column": 3,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "row": 8,
+      "column": 4,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "row": 8,
+      "column": 5,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "row": 8,
+      "column": 6,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "row": 8,
+      "column": 7,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "row": 8,
+      "column": 8,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "row": 8,
+      "column": 9,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "row": 9,
+      "column": 0,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "row": 9,
+      "column": 1,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "row": 9,
+      "column": 2,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "row": 9,
+      "column": 3,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "row": 9,
+      "column": 4,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "row": 9,
+      "column": 5,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "row": 9,
+      "column": 6,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "row": 9,
+      "column": 7,
+      "ranks": [
+        1,
+        3
+      ]
+    },
+    {
+      "row": 9,
+      "column": 8,
+      "ranks": [
+        0,
+        2
+      ]
+    },
+    {
+      "row": 9,
+      "column": 9,
+      "ranks": [
+        1,
+        3
+      ]
+    }
+  ],
+  "result_preview": [
+    [
+      24065,
+      24090,
+      23982,
+      24366,
+      25507,
+      24664
+    ],
+    [
+      25598,
+      25299,
+      25118,
+      24929,
+      26327,
+      25606
+    ],
+    [
+      25461,
+      24447,
+      24627,
+      24892,
+      26370,
+      25749
+    ],
+    [
+      24474,
+      24509,
+      24194,
+      24245,
+      25324,
+      24942
+    ],
+    [
+      24848,
+      24176,
+      24924,
+      24826,
+      26138,
+      25374
+    ],
+    [
+      25244,
+      24379,
+      24989,
+      24876,
+      26044,
+      25291
+    ]
+  ],
+  "communication_note": "Byte counts represent NumPy application payloads transferred by the program; MPI protocol/runtime overhead is not included."
+}
